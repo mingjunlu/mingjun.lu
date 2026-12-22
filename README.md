@@ -11,7 +11,7 @@ My personal website built with [Astro](https://astro.build).
 
 ## ☑️ Prerequisites
 
-- Node.js v26.12.1
+- Node.js v26.15.1
 - pnpm v12.6.0
 
 ## 🧞 Commands
