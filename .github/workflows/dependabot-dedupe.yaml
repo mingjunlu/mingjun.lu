@@ -32,5 +32,5 @@ jobs:
       - name: Commit and push if lockfile changed
         run: |
           git add pnpm-lock.yaml
-          git commit -m "➖ Deduplicate dependencies [dependabot skip]" || exit 0
+          git commit -m "chore: deduplicate dependencies [dependabot skip]" || exit 0
           git push origin ${{ github.ref_name }}
