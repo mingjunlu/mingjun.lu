@@ -27,7 +27,7 @@
     "mdast-util-to-string": "^4.0.0",
     "reading-time": "^1.5.0",
     "sanitize-html": "^2.18.2",
-    "terser": "^5.50.0"
+    "terser": "^5.51.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
